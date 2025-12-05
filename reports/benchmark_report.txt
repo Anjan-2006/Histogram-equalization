@@ -1,0 +1,22 @@
+=== VIDEO BENCHMARK REPORT ===
+
+GPU:
+  Frame Count:        646 frames
+  Compute Time:       52.900 seconds
+  FPS:                12.21 frames/sec
+  Peak VRAM Usage:    481 MB
+  Output Video:       output_gpu/gpu_output.mp4
+
+CPU:
+  Frame Count:        646 frames
+  Compute Time:       74.903 seconds
+  FPS:                8.62 frames/sec
+  Peak RAM Usage:     1191 MB
+  Output Video:       output_cpu/cpu_output.mp4
+
+Memory Stats:
+  CPU Peak RAM:       1191 MB
+  GPU Peak VRAM:      481 MB
+
+Speedup:
+  GPU is 1.42× faster than CPU
